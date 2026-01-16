@@ -9,6 +9,7 @@ const projects = [
     tech: ["Python", "Streamlit", "Scikit-learn", "SVM", "Random Forest"],
     icon: HeartPulse,
     color: "from-red-500/20 to-pink-500/20",
+    liveUrl: "https://diagno-bot-cmjqvt2isttx65uhgzhg7e.streamlit.app/",
   },
   {
     title: "Comprehensive Mental Health Website",
@@ -67,9 +68,16 @@ const Projects = () => {
                     <button className="p-2 bg-background/80 backdrop-blur rounded-lg hover:bg-background transition-colors">
                       <Github className="w-4 h-4" />
                     </button>
-                    <button className="p-2 bg-background/80 backdrop-blur rounded-lg hover:bg-background transition-colors">
-                      <ExternalLink className="w-4 h-4" />
-                    </button>
+                    {project.liveUrl && (
+                      <a 
+                        href={project.liveUrl} 
+                        target="_blank" 
+                        rel="noopener noreferrer"
+                        className="p-2 bg-background/80 backdrop-blur rounded-lg hover:bg-background transition-colors"
+                      >
+                        <ExternalLink className="w-4 h-4" />
+                      </a>
+                    )}
                   </div>
                 </div>
 
