@@ -18,6 +18,7 @@ const projects = [
     tech: ["React.js", "JavaScript", "HTML/CSS", "AI Chatbot"],
     icon: Brain,
     color: "from-blue-500/20 to-cyan-500/20",
+    liveUrl: "https://mantra-care-f37v.vercel.app/",
   },
   {
     title: "Movies Correlation Project",
