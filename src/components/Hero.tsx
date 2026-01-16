@@ -74,7 +74,7 @@ const Hero = () => {
               <Github className="w-6 h-6 group-hover:text-primary transition-colors" />
             </a>
             <a
-              href="https://www.linkedin.com/in/padmnabhamkhedekar/"
+              href="https://www.linkedin.com/in/padmnabhamkhedekar2612"
               target="_blank"
               rel="noopener noreferrer"
               className="p-3 glass rounded-xl hover:bg-primary/20 transition-all duration-300 group"

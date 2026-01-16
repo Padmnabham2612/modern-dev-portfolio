@@ -63,7 +63,7 @@ const Contact = () => {
             </a>
 
             <a
-              href="https://www.linkedin.com/in/padmnabhamkhedekar/"
+              href="https://www.linkedin.com/in/padmnabhamkhedekar2612"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-4 p-4 glass rounded-xl hover:border-primary/50 transition-colors group"
