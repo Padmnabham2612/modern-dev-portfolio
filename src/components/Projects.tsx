@@ -66,9 +66,14 @@ const Projects = () => {
                   
                   {/* Floating Actions */}
                   <div className="absolute top-4 right-4 flex gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
-                    <button className="p-2 bg-background/80 backdrop-blur rounded-lg hover:bg-background transition-colors">
+                    <a 
+                      href="https://github.com/Padmnhabam" 
+                      target="_blank" 
+                      rel="noopener noreferrer"
+                      className="p-2 bg-background/80 backdrop-blur rounded-lg hover:bg-background transition-colors"
+                    >
                       <Github className="w-4 h-4" />
-                    </button>
+                    </a>
                     {project.liveUrl && (
                       <a 
                         href={project.liveUrl} 
