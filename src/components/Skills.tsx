@@ -1,11 +1,16 @@
 import { motion } from "framer-motion";
-import { Code2, Database, GitBranch, Brain, Wrench, Users } from "lucide-react";
+import { Code2, Database, GitBranch, Brain, Wrench, Users, Globe } from "lucide-react";
 
 const skillCategories = [
   {
     title: "Languages & Frameworks",
     icon: Code2,
-    skills: ["Python", "Java", "JavaScript", "React.js", "HTML & CSS", "SQL"],
+    skills: ["Python", "Java", "JavaScript", "TypeScript", "SQL"],
+  },
+  {
+    title: "Web Development",
+    icon: Globe,
+    skills: ["React.js", "HTML & CSS", "Responsive Design", "Vite", "Tailwind CSS", "REST APIs"],
   },
   {
     title: "Data Science & ML",
