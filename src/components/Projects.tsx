@@ -27,6 +27,7 @@ const projects = [
     tech: ["Python", "Pandas", "NumPy", "Data Visualization"],
     icon: Film,
     color: "from-purple-500/20 to-violet-500/20",
+    liveUrl: "https://moviescorrelationproject-z6zu9nqtihdtvc3pckjxd7.streamlit.app/",
   },
 ];
 
