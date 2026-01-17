@@ -66,7 +66,7 @@ const Hero = () => {
             className="flex items-center justify-center gap-4 mb-12"
           >
             <a
-              href="https://github.com/padmnabham"
+              href="https://github.com/Padmnhabam"
               target="_blank"
               rel="noopener noreferrer"
               className="p-3 glass rounded-xl hover:bg-primary/20 transition-all duration-300 group"
